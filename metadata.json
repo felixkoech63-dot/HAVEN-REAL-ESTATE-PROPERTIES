@@ -1,0 +1,8 @@
+{
+  "name": "HAVEN & KEY",
+  "description": "HAVEN & KEY — Luxury Living Without Borders. Global luxury real estate portfolio, private advisory, and property concierge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
